@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="73" height="34" viewBox="0 0 73 34">
+  <rect x=".5" y=".5" width="72" height="33" rx="8" fill="#172636" stroke="#607984"/>
+  <g transform="translate(8 7)" fill="none" stroke="#91d7ff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5a5 5 0 1 0 0 10m3-8v6m-3-3h6m3-3v6m-2-3h4"/></g>
+  <text x="35" y="22" fill="#f2f6f7" font-family="system-ui,sans-serif" font-size="14" font-weight="650">C++</text>
+</svg>

@@ -1,25 +1,59 @@
-# ![Nicolas Araujo · Inteligência Artificial, dados e projetos da FIAP](assets/capa-perfil.svg)
+<h1 align="center">
+  <img src="assets/capa-perfil.svg" alt="Nicolas Araujo · Desenvolvedor | IA aplicada, dados e backend" width="960">
+</h1>
 
-Sou estudante de **Inteligência Artificial na FIAP**. Aqui reúno projetos em que aplico análise de dados e machine learning, da exploração dos dados à integração de modelos em aplicações.
+<p align="center">
+  <a href="#projetos-em-destaque"><img src="assets/link-projetos.svg" alt="Projetos em destaque" height="32"></a>
+  <a href="#histórico-da-graduação"><img src="assets/link-fiap.svg" alt="Histórico da graduação na FIAP" height="32"></a>
+  <a href="https://www.linkedin.com/in/nicolas--araujo/"><img src="assets/link-linkedin.svg" alt="LinkedIn de Nicolas Araujo" height="32"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/nicolas--araujo/)
+Desenvolvo **APIs, aplicações de dados e integrações com modelos de IA**. Já construí fluxos que recebem leituras de um ESP32, armazenam a telemetria e entregam previsões ou alertas a um painel. Trabalho principalmente com **Python**, do notebook à API, e uso **R, SQL e C++** em estatística, bancos relacionais e sistemas embarcados.
 
-## 🎓 [FIAP · Meu repositório principal](https://github.com/Nico-Araujo/FIAP)
+## Linguagens e ferramentas
 
-É onde organizo as entregas da graduação. O repositório reúne projetos por fase, desafios e documentação técnica sobre **machine learning, engenharia de dados, IA generativa e IoT**.
+<p>
+  <img src="assets/linguagem-python.svg" alt="Python" height="33">
+  <img src="assets/linguagem-r.svg" alt="R" height="33">
+  <img src="assets/linguagem-cpp.svg" alt="C++" height="33">
+  <img src="assets/linguagem-sql.svg" alt="SQL" height="33">
+  <img src="assets/linguagem-js.svg" alt="JavaScript" height="33">
+</p>
 
-**[Explorar os projetos e as entregas da FIAP →](https://github.com/Nico-Araujo/FIAP)**
+- **Backend e dados** · FastAPI, Flask, SQLite, PostgreSQL e Streamlit.
+- **Machine learning e IA generativa** · pandas, NumPy, scikit-learn, PyTorch, YOLOv5, OpenAI Agents SDK e Ollama.
+- **IoT e interfaces** · ESP32, C/C++ e MicroPython para firmware. HTML, CSS e JavaScript em interfaces de projetos da formação.
 
-### Projetos para conhecer
+## Projetos em destaque
 
-- **[CardioIA](https://github.com/Nico-Araujo/cardioia-7-portfolio)** — projeto em dupla que simula o acompanhamento de sinais cardíacos. Trabalhei no backend em Python e FastAPI, na integração do modelo e do assistente de IA com a API e no firmware em MicroPython.
-- **[FarmTech Solutions](https://github.com/Nico-Araujo/FarmTech)** — projeto em equipe que usa dados de clima e solo para prever o rendimento de safras. Compara modelos de regressão em notebooks Python.
+### CardioIA · Telemetria e IA aplicada
 
-## Linguagens
+<img src="assets/cardioia-fluxo.svg" alt="Fluxo do CardioIA: ESP32 envia telemetria à API FastAPI, que persiste as leituras, aciona o modelo e fornece dados aos painéis web e Android." width="960">
 
-| Linguagem | Aplicações |
-| :--- | :--- |
-| **R** | Estatística e visualização de dados |
-| **Python** | Análise de dados, machine learning e desenvolvimento de APIs |
-| **C++** | Lógica de programação e algoritmos |
-| **SQL** | Consultas e manipulação de dados relacionais |
+Em dupla, integramos telemetria simulada, um classificador e um assistente de IA aos painéis web e Android. Fiquei responsável pelo **backend em FastAPI**, pelo firmware em **MicroPython** e pela integração do modelo e dos agentes com a API. A entrega registrou **105 testes de backend aprovados**.
+
+[Repositório e demonstração ↗](https://github.com/Nico-Araujo/cardioia-7-portfolio#demonstração-e-validação) · [Circuito no Wokwi ↗](https://wokwi.com/projects/480345789543663617)
+
+### FarmTech Solutions · Previsão agrícola
+
+Em equipe, analisamos dados de clima e solo, exploramos agrupamentos e comparamos **cinco modelos de regressão** para estimar o rendimento de safras. O notebook documenta o pré-processamento, as métricas e a comparação dos modelos.
+
+[Repositório e notebook ↗](https://github.com/Nico-Araujo/FarmTech#notebook-jupyter)
+
+### Hermes Reply · Monitoramento industrial
+
+No desafio em equipe, ligamos sensores **ESP32** a um banco relacional e a um dashboard **Streamlit**. O pipeline usa **Isolation Forest** para detectar leituras anômalas e **Random Forest** para classificar alertas.
+
+[Repositório e arquitetura ↗](https://github.com/Nico-Araujo/Enterprise-Challenge)
+
+## Histórico da graduação
+
+> **FIAP ON · Tecnólogo em Inteligência Artificial · 2025–2026**  
+> Concluí todas as disciplinas e aguardo a colação de grau.
+
+O [repositório FIAP](https://github.com/Nico-Araujo/FIAP) é o registro final das minhas entregas da graduação. Os índices organizam os projetos por fase, com código, relatórios e demonstrações.
+
+- [**2025 · Primeiro ano**](https://github.com/Nico-Araujo/FIAP/blob/main/1TIAO/README.md) · FarmTech, Hermes Reply, estatística em R, sistemas embarcados e visão computacional.
+- [**2026 · Segundo ano**](https://github.com/Nico-Araujo/FIAP/blob/main/2TIAO/README.md) · Evolução do CardioIA, integração web e mobile, agentes e o desafio Genoma360 da Dasa.
+
+[**Abrir o histórico completo da FIAP ↗**](https://github.com/Nico-Araujo/FIAP)

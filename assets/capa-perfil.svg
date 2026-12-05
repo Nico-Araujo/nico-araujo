@@ -1,47 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 246" width="960" height="246" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302" role="img" aria-labelledby="title desc">
   <title id="title">Nicolas Araujo</title>
-  <desc id="desc">Inteligência Artificial, dados e projetos da FIAP.</desc>
+  <desc id="desc">Desenvolvedor. IA aplicada, dados e backend.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="960" y2="246" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#121523"/>
-      <stop offset="1" stop-color="#24172e"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="302" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101c2c"/>
+      <stop offset="1" stop-color="#0a2a29"/>
     </linearGradient>
-    <linearGradient id="line" x1="576" y1="196" x2="861" y2="66" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#ae89fa"/>
-      <stop offset="1" stop-color="#ff83b0"/>
-    </linearGradient>
-    <linearGradient id="area" x1="0" y1="66" x2="0" y2="200" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#f782b5" stop-opacity=".25"/>
-      <stop offset="1" stop-color="#f782b5" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#efcefc" stroke-opacity=".13"/>
+    <radialGradient id="glow">
+      <stop stop-color="#1c8670" stop-opacity=".37"/>
+      <stop offset="1" stop-color="#1c8670" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#72efd0" stroke-opacity=".14"/>
     </pattern>
-    <linearGradient id="gridFade">
+    <linearGradient id="fade">
       <stop stop-color="#fff" stop-opacity="0"/>
-      <stop offset=".24" stop-color="#fff"/>
+      <stop offset=".30" stop-color="#fff"/>
       <stop offset=".86" stop-color="#fff"/>
-      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".12"/>
     </linearGradient>
-    <mask id="gridMask">
-      <rect x="538" y="0" width="400" height="246" fill="url(#gridFade)"/>
+    <mask id="grid-mask">
+      <rect x="490" y="21" width="452" height="260" fill="url(#fade)"/>
     </mask>
+    <clipPath id="edge"><rect x="1" y="1" width="958" height="300" rx="20"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="958" height="244" rx="20" fill="url(#background)" stroke="#67516c" stroke-width="2"/>
-  <rect x="538" y="22" width="400" height="202" fill="url(#grid)" mask="url(#gridMask)"/>
-  <path d="M574 168C613 166 632 179 659 154S701 111 730 126S777 151 803 105S849 108 880 61L880 208H574Z" fill="url(#area)"/>
-  <path d="M574 185C618 170 646 197 679 173S731 139 762 155S814 140 832 125S863 124 891 98" fill="none" stroke="#cdaef8" stroke-opacity=".42" stroke-width="2" stroke-dasharray="4 7"/>
-  <path d="M574 168C613 166 632 179 659 154S701 111 730 126S777 151 803 105S849 108 880 61" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
-  <g fill="#211829" stroke="url(#line)" stroke-width="2">
-    <circle cx="574" cy="168" r="4"/>
-    <circle cx="659" cy="154" r="4"/>
-    <circle cx="730" cy="126" r="5"/>
-    <circle cx="803" cy="105" r="5"/>
+
+  <g clip-path="url(#edge)">
+    <rect width="960" height="302" fill="url(#bg)"/>
+    <ellipse cx="773" cy="156" rx="305" ry="225" fill="url(#glow)"/>
+    <rect x="490" y="21" width="452" height="260" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <path d="M0 260H960" stroke="#7de8c7" stroke-opacity=".20"/>
   </g>
-  <circle cx="880" cy="61" r="11" fill="#ff83b0" fill-opacity=".19"/>
-  <circle cx="880" cy="61" r="4.5" fill="#ffabd0"/>
-  <path d="M54 58h32" stroke="#ff83b0" stroke-width="3" stroke-linecap="round"/>
-  <text x="54" y="91" fill="#ffabd0" font-family="monospace" font-size="18" font-weight="bold" letter-spacing="1.5">@NICO-ARAUJO</text>
-  <text x="51" y="152" fill="#f8f5fb" font-family="system-ui, sans-serif" font-size="60" font-weight="750" letter-spacing="-2">Nicolas Araujo</text>
-  <text x="54" y="188" fill="#e0d4e8" font-family="system-ui, sans-serif" font-size="22">Inteligência Artificial · Dados · FIAP</text>
+
+  <rect x="1" y="1" width="958" height="300" rx="20" fill="none" stroke="#485d68" stroke-width="2"/>
+  <path d="M58 61h18m-9-9v18" stroke="#6ff0c5" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="88" y="67" fill="#8bf2d0" font-family="ui-monospace,monospace" font-size="20" font-weight="700" letter-spacing="1.4">@NICO-ARAUJO</text>
+  <text x="53" y="150" fill="#f3f9fb" font-family="system-ui,sans-serif" font-size="68" font-weight="750" letter-spacing="-2.3">Nicolas Araujo</text>
+  <text x="57" y="203" fill="#d7eee9" font-family="system-ui,sans-serif" font-size="34" font-weight="550">Desenvolvedor</text>
+  <text x="58" y="285" fill="#a9c2cc" font-family="ui-monospace,monospace" font-size="19" letter-spacing="1.6">IA APLICADA / DADOS / BACKEND</text>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M558 151h43l20-38h64m-84 38 20 41h64m54-79h55l24 38h69m-148 41h55l24-41" stroke="#3f766e" stroke-width="2"/>
+    <path d="M558 151h43l20-38h64m54 0h55l24 38h69" stroke="#73ebc6" stroke-width="2.5"/>
+    <circle cx="601" cy="151" r="3" fill="#73ebc6"/>
+    <circle cx="818" cy="151" r="3" fill="#73ebc6"/>
+    <circle cx="559" cy="151" r="27" fill="#152d39" stroke="#94abb9"/>
+    <rect x="685" y="87" width="54" height="52" rx="13" fill="#14362e" stroke="#73ebc6"/>
+    <rect x="685" y="166" width="54" height="52" rx="13" fill="#252c42" stroke="#aaa9ed"/>
+    <circle cx="887" cy="151" r="27" fill="#1a4339" stroke="#73ebc6"/>
+    <path d="M545 151h5l4-7 5 14 5-10 3 3h5M701 108l-6 5 6 5m23-10 6 5-6 5m-9-12-6 14M704 198v-7m8 7v-13m8 13v-9M876 144h22v14h-22z" stroke="#c7fbeb" stroke-width="2"/>
+  </g>
+  <g fill="#b9d3d2" font-family="ui-monospace,monospace" font-size="13" text-anchor="middle" letter-spacing=".8">
+    <text x="559" y="194">IOT</text>
+    <text x="712" y="77">API</text>
+    <text x="712" y="238">MODELO</text>
+    <text x="887" y="194">PAINEL</text>
+  </g>
 </svg>

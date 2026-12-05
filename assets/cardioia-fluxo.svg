@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-labelledby="title">
+  <title id="title">O ESP32 envia telemetria à API. A API integra a análise e atende aos painéis.</title>
+  <rect x="1" y="1" width="958" height="148" rx="15" fill="#122232" stroke="#536975" stroke-width="2"/>
+  <g fill="none" stroke="#76e7c9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M228 75h72m-6-5 6 5-6 5m253-5h29q15 0 15-15t15-15h63m-6-5 6 5-6 5"/>
+    <path d="M547 75h29q15 0 15 15t15 15h63m-6-5 6 5-6 5" stroke="#afaff5"/>
+  </g>
+  <g font-family="ui-monospace,monospace" font-size="17" font-weight="700" letter-spacing="1" fill="#8aecd0">
+    <text x="27" y="60">TELEMETRIA</text>
+    <text x="325" y="60">BACKEND</text>
+    <text x="692" y="36">ANÁLISE</text>
+    <text x="692" y="97" fill="#c2bafa">INTERFACE</text>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="26" font-weight="650" fill="#f2fafb">
+    <text x="27" y="100">ESP32</text>
+    <text x="325" y="100">FastAPI</text>
+    <text x="692" y="62">Modelo + agentes</text>
+    <text x="692" y="123">Web + Android</text>
+  </g>
+</svg>
