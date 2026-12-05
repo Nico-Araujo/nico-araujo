@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 246" width="960" height="246" role="img" aria-labelledby="title desc">
+  <title id="title">Nicolas Araujo</title>
+  <desc id="desc">Inteligência Artificial, dados e projetos da FIAP.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="960" y2="246" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121523"/>
+      <stop offset="1" stop-color="#24172e"/>
+    </linearGradient>
+    <linearGradient id="line" x1="576" y1="196" x2="861" y2="66" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ae89fa"/>
+      <stop offset="1" stop-color="#ff83b0"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="66" x2="0" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f782b5" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#f782b5" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#efcefc" stroke-opacity=".13"/>
+    </pattern>
+    <linearGradient id="gridFade">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".24" stop-color="#fff"/>
+      <stop offset=".86" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect x="538" y="0" width="400" height="246" fill="url(#gridFade)"/>
+    </mask>
+  </defs>
+  <rect x="1" y="1" width="958" height="244" rx="20" fill="url(#background)" stroke="#67516c" stroke-width="2"/>
+  <rect x="538" y="22" width="400" height="202" fill="url(#grid)" mask="url(#gridMask)"/>
+  <path d="M574 168C613 166 632 179 659 154S701 111 730 126S777 151 803 105S849 108 880 61L880 208H574Z" fill="url(#area)"/>
+  <path d="M574 185C618 170 646 197 679 173S731 139 762 155S814 140 832 125S863 124 891 98" fill="none" stroke="#cdaef8" stroke-opacity=".42" stroke-width="2" stroke-dasharray="4 7"/>
+  <path d="M574 168C613 166 632 179 659 154S701 111 730 126S777 151 803 105S849 108 880 61" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#211829" stroke="url(#line)" stroke-width="2">
+    <circle cx="574" cy="168" r="4"/>
+    <circle cx="659" cy="154" r="4"/>
+    <circle cx="730" cy="126" r="5"/>
+    <circle cx="803" cy="105" r="5"/>
+  </g>
+  <circle cx="880" cy="61" r="11" fill="#ff83b0" fill-opacity=".19"/>
+  <circle cx="880" cy="61" r="4.5" fill="#ffabd0"/>
+  <path d="M54 58h32" stroke="#ff83b0" stroke-width="3" stroke-linecap="round"/>
+  <text x="54" y="91" fill="#ffabd0" font-family="monospace" font-size="18" font-weight="bold" letter-spacing="1.5">@NICO-ARAUJO</text>
+  <text x="51" y="152" fill="#f8f5fb" font-family="system-ui, sans-serif" font-size="60" font-weight="750" letter-spacing="-2">Nicolas Araujo</text>
+  <text x="54" y="188" fill="#e0d4e8" font-family="system-ui, sans-serif" font-size="22">Inteligência Artificial · Dados · FIAP</text>
+</svg>
