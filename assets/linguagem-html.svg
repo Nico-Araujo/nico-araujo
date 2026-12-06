@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="34" viewBox="0 0 87 34">
+  <rect x=".5" y=".5" width="86" height="33" rx="8" fill="#172636" stroke="#607984"/>
+  <g transform="translate(8 7)" fill="none" stroke="#ffab85" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 3h7l3 3v11H5zM12 3v4h3m-6 3-2 2 2 2m2-4 2 2-2 2"/>
+  </g>
+  <text x="35" y="22" fill="#f2f6f7" font-family="system-ui,sans-serif" font-size="14" font-weight="650">HTML</text>
+</svg>

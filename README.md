@@ -24,6 +24,7 @@ Desenvolvo **APIs, aplicações de dados e integrações com modelos de IA**. J�
   <img src="assets/linguagem-r.svg" alt="R" height="33">
   <img src="assets/linguagem-cpp.svg" alt="C++" height="33">
   <img src="assets/linguagem-sql.svg" alt="SQL" height="33">
+  <img src="assets/linguagem-html.svg" alt="HTML" height="33">
   <img src="assets/linguagem-js.svg" alt="JavaScript" height="33">
 </p>
 
