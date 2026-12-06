@@ -66,3 +66,10 @@ O [repositório FIAP](https://github.com/Nico-Araujo/FIAP) é o registro final d
 - [**2026 · Segundo ano**](https://github.com/Nico-Araujo/FIAP/blob/main/2TIAO/README.md) · Evolução do CardioIA, integração web e mobile, agentes e o desafio Genoma360 da Dasa.
 
 [**Abrir o histórico completo da FIAP ↗**](https://github.com/Nico-Araujo/FIAP)
+
+## Contribuições no GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribuicoes-escuro.svg">
+  <img src="assets/contribuicoes-claro.svg" alt="Cobrinha animada percorrendo o calendário de contribuições de Nicolas Araujo no GitHub." width="960">
+</picture>
