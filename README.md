@@ -27,9 +27,6 @@ Desenvolvo **APIs, aplicações de dados e integrações com modelos de IA**. J�
   <img src="assets/linguagem-js.svg" alt="JavaScript" height="33">
 </p>
 
-<img src="assets/most-used-languages.svg" alt="Most Used Languages. Jupyter Notebook 83,30% · Python 13,99% · JavaScript 0,88% · HTML 0,64% · C++ 0,60% · R 0,34% · CSS 0,21% · C 0,02% · Dockerfile 0,01% · Shell &lt;0,01%." width="760">
-
-<sub>Percentuais sobre o total de bytes detectados nos 8 repositórios públicos do perfil, sem forks. Dados da API do GitHub consultados em 05/12/2026.</sub>
 
 - **Backend e dados** · FastAPI, Flask, SQLite, PostgreSQL e Streamlit.
 - **Machine learning e IA generativa** · pandas, NumPy, scikit-learn, PyTorch, YOLOv5, OpenAI Agents SDK e Ollama.
