@@ -2,13 +2,20 @@
   <img src="assets/capa-perfil.svg" alt="Nicolas Araujo · Desenvolvedor | IA aplicada, dados e backend" width="960">
 </h1>
 
-<p align="center">
-  <a href="#projetos-em-destaque"><img src="assets/link-projetos.svg" alt="Projetos em destaque" height="32"></a>
-  <a href="#histórico-da-graduação"><img src="assets/link-fiap.svg" alt="Histórico da graduação na FIAP" height="32"></a>
+## Redes sociais e contato
+
+<p>
   <a href="https://www.linkedin.com/in/nicolas--araujo/"><img src="assets/link-linkedin.svg" alt="LinkedIn de Nicolas Araujo" height="32"></a>
+  <a href="http://lattes.cnpq.br/1388831813013640"><img src="assets/link-lattes.svg" alt="Currículo Lattes de Nicolas Araujo" height="32"></a>
+  <a href="mailto:nico.silva.araujo@gmail.com"><img src="assets/link-gmail.svg" alt="Enviar e-mail para Nicolas Araujo" height="32"></a>
 </p>
 
 Desenvolvo **APIs, aplicações de dados e integrações com modelos de IA**. Já construí fluxos que recebem leituras de um ESP32, armazenam a telemetria e entregam previsões ou alertas a um painel. Trabalho principalmente com **Python**, do notebook à API, e uso **R, SQL e C++** em estatística, bancos relacionais e sistemas embarcados.
+
+<p align="center">
+  <a href="#projetos-em-destaque"><img src="assets/link-projetos.svg" alt="Projetos em destaque" height="32"></a>
+  <a href="#histórico-da-graduação"><img src="assets/link-fiap.svg" alt="Histórico da graduação na FIAP" height="32"></a>
+</p>
 
 ## Linguagens e ferramentas
 
@@ -19,6 +26,10 @@ Desenvolvo **APIs, aplicações de dados e integrações com modelos de IA**. J�
   <img src="assets/linguagem-sql.svg" alt="SQL" height="33">
   <img src="assets/linguagem-js.svg" alt="JavaScript" height="33">
 </p>
+
+<img src="assets/most-used-languages.svg" alt="Most Used Languages. Jupyter Notebook 83,30% · Python 13,99% · JavaScript 0,88% · HTML 0,64% · C++ 0,60% · R 0,34% · CSS 0,21% · C 0,02% · Dockerfile 0,01% · Shell &lt;0,01%." width="760">
+
+<sub>Percentuais sobre o total de bytes detectados nos 8 repositórios públicos do perfil, sem forks. Dados da API do GitHub consultados em 05/12/2026.</sub>
 
 - **Backend e dados** · FastAPI, Flask, SQLite, PostgreSQL e Streamlit.
 - **Machine learning e IA generativa** · pandas, NumPy, scikit-learn, PyTorch, YOLOv5, OpenAI Agents SDK e Ollama.
