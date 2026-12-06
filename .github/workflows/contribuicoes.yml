@@ -1,0 +1,72 @@
+name: Cobrinha de contribuições
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contribuicoes.yml'
+
+permissions: {}
+
+concurrency:
+  group: cobrinha-do-perfil
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: Gerar a animação
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Gerar SVGs dos temas claro e escuro
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/contribuicoes-claro.svg?palette=github-light&color_snake=#136f63&color_dots=#eaf1f4,#b5ebdc,#77d9c0,#399d89,#1b6254
+            dist/contribuicoes-escuro.svg?palette=github-dark&color_snake=#87efcc&color_dots=#263441,#23574f,#318674,#45b99b,#68dbb7
+
+      - name: Guardar os SVGs desta execução
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cobrinha
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    name: Publicar no perfil
+    needs: generate
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Recuperar os SVGs
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: cobrinha
+          path: assets
+
+      - name: Atualizar os SVGs do perfil
+        run: |
+          git add -- assets/contribuicoes-claro.svg assets/contribuicoes-escuro.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Atualiza animação das contribuições'
+          git pull --rebase origin main
+          git push origin HEAD:main
