@@ -35,6 +35,12 @@ Desenvolvo **APIs, aplicações de dados e integrações com modelos de IA**. J�
 
 ## Projetos em destaque
 
+### Veloa · Análise de manutenção de frota
+
+Recriei um painel do Power BI em React e TypeScript para analisar entregas, atrasos e remarcações de uma frota fictícia de bicicletas elétricas, com filtros interativos e mapa da rede.
+
+[Dashboard ao vivo](https://nico-araujo.github.io/veloa-dashboard/) · [Repositório](https://github.com/Nico-Araujo/veloa-dashboard)
+
 ### CardioIA · Telemetria e IA aplicada
 
 <img src="assets/cardioia-fluxo.svg" alt="Fluxo do CardioIA: ESP32 envia telemetria à API FastAPI, que persiste as leituras, aciona o modelo e fornece dados aos painéis web e Android." width="960">
