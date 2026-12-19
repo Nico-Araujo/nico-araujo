@@ -37,7 +37,9 @@ Desenvolvo **APIs, aplicações de dados e integrações com modelos de IA**. J�
 
 ### Veloa · Análise de manutenção de frota
 
-Recriei um painel do Power BI em React e TypeScript para analisar entregas, atrasos e remarcações de uma frota fictícia de bicicletas elétricas, com filtros interativos e mapa da rede.
+<img src="https://raw.githubusercontent.com/Nico-Araujo/veloa-dashboard/main/docs/veloa-fluxo.svg" alt="Fluxo do Veloa. Ordens simuladas alimentam os indicadores em TypeScript, o mapa, as comparações e os detalhes exportáveis em CSV." width="960">
+
+Desenvolvi um dashboard web para o meu portfólio com **React e TypeScript**. Ele permite analisar a manutenção de uma frota fictícia de bicicletas elétricas, comparar períodos e municípios, investigar ordens e compartilhar ou exportar os recortes.
 
 [Dashboard ao vivo](https://nico-araujo.github.io/veloa-dashboard/) · [Repositório](https://github.com/Nico-Araujo/veloa-dashboard)
 
