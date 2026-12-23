@@ -26,12 +26,14 @@ Desenvolvo **APIs, aplicações de dados e integrações com modelos de IA**. J�
   <img src="assets/linguagem-sql.svg" alt="SQL" height="33">
   <img src="assets/linguagem-html.svg" alt="HTML" height="33">
   <img src="assets/linguagem-js.svg" alt="JavaScript" height="33">
+  <img src="assets/linguagem-typescript.svg" alt="TypeScript" height="33">
+  <img src="assets/ferramenta-react.svg" alt="React" height="33">
 </p>
 
 
 - **Backend e dados** · FastAPI, Flask, SQLite, PostgreSQL e Streamlit.
 - **Machine learning e IA generativa** · pandas, NumPy, scikit-learn, PyTorch, YOLOv5, OpenAI Agents SDK e Ollama.
-- **IoT e interfaces** · ESP32, C/C++ e MicroPython para firmware. HTML, CSS e JavaScript em interfaces de projetos da formação.
+- **IoT e interfaces** · ESP32, C/C++ e MicroPython para firmware. HTML, CSS e JavaScript em interfaces de projetos da formação. React e TypeScript no dashboard Veloa.
 
 ## Projetos em destaque
 
